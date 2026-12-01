@@ -24,16 +24,6 @@ Total: **111,569** lines of code across **1175** files in the top 5 languages.
 | Groovy | 11,905 | 3,139 | 2,721 | 215 |
 | Tsx | 10,422 | 2,311 | 1,828 | 142 |
 
-## OpenSSF Scorecard
-
-Overall score: **4.2 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 2/23 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Packaging** (-1/10) — packaging workflow not detected
-
 ## Source
 
 - **Upstream**: <https://github.com/testingisdocumenting/znai>
@@ -57,12 +47,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 10 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 1 | 1 | 15 | 1 | 0 | 0 |
-| last180d | 2026-06-03 | 3 | 17 | 23 | 3 | 0 | 24 |
-| 360d | 2025-12-05 | 9 | 102 | 24 | 16 | 1 | 132 |
-| last720d | 2024-12-10 | 16 | 190 | 24 | 28 | 3 | 268 |
+| 30d | 2026-11-01 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 10 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 1 | 1 | 15 | 1 | 0 | 0 |
+| last180d | 2026-06-04 | 3 | 17 | 23 | 3 | 0 | 24 |
+| 360d | 2025-12-06 | 9 | 100 | 24 | 16 | 1 | 132 |
+| last720d | 2024-12-11 | 16 | 190 | 24 | 28 | 3 | 268 |
 
 ## Improve this data
 
@@ -73,4 +63,4 @@ Install metadata for znai lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:03:16Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:44:24Z._
