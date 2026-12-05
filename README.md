@@ -24,16 +24,6 @@ Total: **111,569** lines of code across **1175** files in the top 5 languages.
 | Groovy | 11,905 | 3,139 | 2,721 | 215 |
 | Tsx | 10,422 | 2,311 | 1,828 | 142 |
 
-## OpenSSF Scorecard
-
-Overall score: **4.2 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 2/23 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Packaging** (-1/10) — packaging workflow not detected
-
 ## Source
 
 - **Upstream**: <https://github.com/testingisdocumenting/znai>
@@ -47,7 +37,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 280 · **Forks**: 21 · **Open issues**: 277 · **Contributors**: 14
+- **Stars**: 279 · **Forks**: 21 · **Open issues**: 277 · **Contributors**: 14
 
 ## Totals (cumulative)
 
@@ -57,12 +47,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 0 | 8 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 0 | 0 | 13 | 0 | 0 | 0 |
-| last180d | 2026-06-07 | 3 | 17 | 23 | 3 | 0 | 0 |
-| 360d | 2025-12-09 | 9 | 98 | 24 | 16 | 1 | 0 |
-| last720d | 2024-12-14 | 16 | 190 | 24 | 28 | 3 | 268 |
+| 30d | 2026-11-05 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 0 | 0 | 8 | 0 | 0 | 0 |
+| 90d | 2026-09-06 | 0 | 0 | 13 | 0 | 0 | 0 |
+| last180d | 2026-06-08 | 3 | 17 | 23 | 3 | 0 | 24 |
+| 360d | 2025-12-10 | 9 | 96 | 24 | 16 | 1 | 132 |
+| last720d | 2024-12-15 | 16 | 190 | 24 | 28 | 3 | 268 |
 
 ## Improve this data
 
@@ -73,4 +63,4 @@ Install metadata for znai lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:55:34Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:03:26Z._
