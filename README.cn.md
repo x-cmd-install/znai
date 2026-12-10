@@ -24,6 +24,16 @@ x install znai
 | Groovy | 11,905 | 3,139 | 2,721 | 215 |
 | Tsx | 10,422 | 2,311 | 1,828 | 142 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **4.2 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (0/10) — Found 2/23 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Packaging** (-1/10) — packaging workflow not detected
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/testingisdocumenting/znai>
@@ -47,12 +57,12 @@ x install znai
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 7 | 0 | 0 | 0 |
-| 90d | 2026-09-10 | 0 | 0 | 12 | 0 | 0 | 0 |
-| last180d | 2026-06-12 | 3 | 17 | 23 | 3 | 0 | 24 |
-| 360d | 2025-12-14 | 9 | 96 | 24 | 16 | 1 | 132 |
-| last720d | 2024-12-19 | 16 | 190 | 24 | 28 | 3 | 268 |
+| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 0 | 0 | 7 | 0 | 0 | 0 |
+| 90d | 2026-09-11 | 0 | 0 | 12 | 0 | 0 | 0 |
+| last180d | 2026-06-13 | 3 | 17 | 23 | 3 | 0 | 24 |
+| 360d | 2025-12-15 | 9 | 96 | 24 | 16 | 1 | 132 |
+| last720d | 2024-12-20 | 16 | 190 | 24 | 28 | 3 | 268 |
 
 ## 改进这些数据
 
@@ -63,4 +73,4 @@ znai 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T13:12:25Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T16:11:32Z._
