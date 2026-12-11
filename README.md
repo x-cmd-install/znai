@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 7 | 0 | 0 | 0 |
-| 90d | 2026-09-11 | 0 | 0 | 12 | 0 | 0 | 0 |
-| last180d | 2026-06-13 | 3 | 17 | 23 | 3 | 0 | 24 |
-| 360d | 2025-12-15 | 9 | 96 | 24 | 16 | 1 | 132 |
-| last720d | 2024-12-20 | 16 | 190 | 24 | 28 | 3 | 268 |
+| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 6 | 0 | 0 | 0 |
+| 90d | 2026-09-12 | 0 | 0 | 12 | 0 | 0 | 0 |
+| last180d | 2026-06-14 | 3 | 17 | 23 | 3 | 0 | 24 |
+| 360d | 2025-12-16 | 9 | 96 | 24 | 16 | 1 | 132 |
+| last720d | 2024-12-21 | 16 | 190 | 24 | 28 | 3 | 268 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for znai lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:11:30Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:39:44Z._
